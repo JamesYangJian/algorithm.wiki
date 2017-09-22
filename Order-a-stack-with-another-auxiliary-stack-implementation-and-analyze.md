@@ -5,14 +5,15 @@ When s_a is empty, push all element from s_h and push to s_a by order.
 After that, the data in s_a will be in decrease-order.
 
 Pesudo code like below:
-while not s_a.empty():           ---- 1
-    x = s_a.pop()
-    while s_h.peek() < x:        ---- 2
-        s_a.push(s_h.pop())
-    s_h.push(x)
 
-while not s_h.empty():
-    s_a.push(s_h.pop())
+    while not s_a.empty():           #---- 1
+        x = s_a.pop()
+        while not s_h.empty() and s_h.peek() < x:        #---- 2
+            s_a.push(s_h.pop())
+        s_h.push(x)
+
+    while not s_h.empty():
+        s_a.push(s_h.pop())
 
 In the extrem case, when element in s_a is in reverse order, the number of loop condition 1 is about n^1.82
 while loop condition 2 is about n
