@@ -30,7 +30,7 @@ See below data:
 
 the scale for each round is 10 times than previous one.
 
-    times2 = n3*lgn3/n2*lgn2 = 10 * lg(100000)/lg(10000) = 10 * 6 / 5 = 12
+    times2 = n3*lgn3/n2*lgn2 = 10 * lg(1000000)/lg(100000) = 10 * 6 / 5 = 12
     T3=39.565229 T2=3.176408 T3/T2 = 12.455
 
     times1 = n2*lgn2/n1*lgn1 = 10 * lg(100000)/lg(10000) = 10 * 5 / 4 = 12.5
